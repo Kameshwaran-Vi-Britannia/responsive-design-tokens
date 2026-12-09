@@ -6,7 +6,7 @@
 
 | Laptop (1024px) | Large screen (1440px) |
 |---|---|
-| ![1024px light](screenshots/1024px-light.png) | ![1440px light](screenshots/1440px-light.png) |
+| ![1024px light](1024px-light.png) | ![1440px light](screenshots/1440px-light.png) |
 
 ## Dark mode
 
