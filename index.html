@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Responsive Dashboard - Design Tokens Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="app">
+    <header class="topbar glass">
+      <p class="brand">TokenBoard</p>
+      <button type="button" id="theme-toggle" class="btn" aria-pressed="false">Dark mode</button>
+    </header>
+
+    <nav class="sidenav glass" aria-label="Primary">
+      <ul>
+        <li><a href="#overview" aria-current="page">Overview</a></li>
+        <li><a href="#stats">Stats</a></li>
+        <li><a href="#activity">Activity</a></li>
+        <li><a href="#team">Team</a></li>
+      </ul>
+    </nav>
+
+    <main id="main-content" class="content">
+      <section id="overview" class="hero glass" aria-labelledby="overview-title">
+        <h1 id="overview-title">Responsive Dashboard</h1>
+        <p>Built mobile-first with CSS custom properties, Grid and Flexbox. Resize the window to see 1, 2, 3 and 4 column layouts.</p>
+      </section>
+
+      <section id="stats" aria-labelledby="stats-title">
+        <h2 id="stats-title">Key stats</h2>
+        <div class="grid">
+          <article class="card glass">
+            <h3>Visitors</h3>
+            <p class="metric">12,480</p>
+          </article>
+          <article class="card glass">
+            <h3>Revenue</h3>
+            <p class="metric">48,200</p>
+          </article>
+          <article class="card glass">
+            <h3>Orders</h3>
+            <p class="metric">1,942</p>
+          </article>
+          <article class="card glass">
+            <h3>Uptime</h3>
+            <p class="metric">99.9%</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="activity" aria-labelledby="activity-title">
+        <h2 id="activity-title">Activity</h2>
+        <div class="grid grid-wide">
+          <article class="card glass">
+            <h3>Weekly traffic</h3>
+            <div class="bars" role="img" aria-label="Bar chart: traffic rises from Monday to Friday, then drops on the weekend">
+              <span style="--h: 40%"></span>
+              <span style="--h: 55%"></span>
+              <span style="--h: 70%"></span>
+              <span style="--h: 85%"></span>
+              <span style="--h: 100%"></span>
+              <span style="--h: 45%"></span>
+              <span style="--h: 30%"></span>
+            </div>
+          </article>
+          <article class="card glass">
+            <h3>Latest events</h3>
+            <ul class="events">
+              <li>New user signed up</li>
+              <li>Report exported</li>
+              <li>Deployment finished</li>
+              <li>Invoice paid</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="team" aria-labelledby="team-title">
+        <h2 id="team-title">Team</h2>
+        <div class="table-wrap glass" role="region" aria-label="Team table" tabindex="0">
+          <table>
+            <caption>Team members and roles</caption>
+            <thead>
+              <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Role</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Asha</th><td>Designer</td><td>Active</td></tr>
+              <tr><th scope="row">Ravi</th><td>Developer</td><td>Active</td></tr>
+              <tr><th scope="row">Meena</th><td>QA</td><td>Away</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer glass">
+      <p>Task 4: design tokens and mobile-first CSS architecture.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
